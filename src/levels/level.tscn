@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=3 uid="uid://cu1hmijlk3lrc"]
+[gd_scene format=3 uid="uid://cu1hmijlk3lrc"]
 
 [ext_resource type="Script" uid="uid://843cit7nl465" path="res://src/levels/level.gd" id="1_fflhd"]
 [ext_resource type="PackedScene" uid="uid://cbssd3406yp7p" path="res://src/UI/energy_bar.tscn" id="2_2p5c1"]
@@ -20,12 +20,12 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_du6bw"]
 radius = 3.0
 
-[node name="Level" type="Node2D" groups=["level"]]
+[node name="Level" type="Node2D" unique_id=1616032465 groups=["level"]]
 process_mode = 3
 y_sort_enabled = true
 script = ExtResource("1_fflhd")
 
-[node name="UI" type="Control" parent="."]
+[node name="UI" type="Control" parent="." unique_id=477574457]
 process_mode = 3
 z_index = 1
 layout_mode = 3
@@ -35,7 +35,7 @@ offset_bottom = 40.0
 mouse_filter = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="PauseButton" type="TextureButton" parent="UI" groups=["pause_button"]]
+[node name="PauseButton" type="TextureButton" parent="UI" unique_id=1559826325 groups=["pause_button"]]
 layout_mode = 0
 offset_left = 4.0
 offset_top = 7.0
@@ -45,11 +45,12 @@ toggle_mode = true
 texture_normal = ExtResource("2_mhwal")
 texture_pressed = ExtResource("3_rgvsn")
 
-[node name="TutorialArrow" parent="UI/PauseButton" instance=ExtResource("4_ayr0s")]
+[node name="TutorialArrow" parent="UI/PauseButton" unique_id=1937757377 instance=ExtResource("4_ayr0s")]
+visible = false
 position = Vector2(21, 42)
 rotation = 3.1415927
 
-[node name="EnergyBar" parent="UI" instance=ExtResource("2_2p5c1")]
+[node name="EnergyBar" parent="UI" unique_id=1578766646 instance=ExtResource("2_2p5c1")]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.225
@@ -62,18 +63,18 @@ offset_right = 100.0
 offset_bottom = 24.0
 metadata/_edit_use_anchors_ = true
 
-[node name="VisitorProgress" parent="UI" instance=ExtResource("3_ht7nh")]
+[node name="VisitorProgress" parent="UI" unique_id=1371105384 instance=ExtResource("3_ht7nh")]
 layout_mode = 0
 offset_left = 564.0
 offset_right = 564.0
 
-[node name="PauseScreen" parent="UI" instance=ExtResource("4_7uf0a")]
+[node name="PauseScreen" parent="UI" unique_id=698220494 instance=ExtResource("4_7uf0a")]
 visible = false
 layout_mode = 1
 offset_right = 600.0
 offset_bottom = 320.0
 
-[node name="FailureScreen" parent="UI" instance=ExtResource("5_yaipp")]
+[node name="FailureScreen" parent="UI" unique_id=1898887854 instance=ExtResource("5_yaipp")]
 visible = false
 layout_mode = 0
 offset_left = 180.0
@@ -81,7 +82,7 @@ offset_top = 90.0
 offset_right = 500.0
 offset_bottom = 270.0
 
-[node name="CompletedScreen" parent="UI" instance=ExtResource("6_m4ebb")]
+[node name="CompletedScreen" parent="UI" unique_id=1489695662 instance=ExtResource("6_m4ebb")]
 visible = false
 layout_mode = 0
 offset_left = 160.0
@@ -89,7 +90,7 @@ offset_top = 90.0
 offset_right = 480.0
 offset_bottom = 270.0
 
-[node name="IntroScreen" parent="UI" instance=ExtResource("7_mhwal")]
+[node name="IntroScreen" parent="UI" unique_id=1375542396 instance=ExtResource("7_mhwal")]
 visible = false
 layout_mode = 0
 offset_left = 160.0
@@ -97,7 +98,7 @@ offset_top = 90.0
 offset_right = 480.0
 offset_bottom = 270.0
 
-[node name="TutorialScroll" type="ScrollContainer" parent="UI"]
+[node name="TutorialScroll" type="ScrollContainer" parent="UI" unique_id=1564761856]
 clip_contents = false
 layout_mode = 0
 offset_left = 430.0
@@ -107,35 +108,35 @@ offset_bottom = 360.0
 mouse_filter = 2
 horizontal_scroll_mode = 0
 
-[node name="TutorialContainer" type="VBoxContainer" parent="UI/TutorialScroll" groups=["tutorial_container"]]
+[node name="TutorialContainer" type="VBoxContainer" parent="UI/TutorialScroll" unique_id=166895711 groups=["tutorial_container"]]
 process_mode = 1
 custom_minimum_size = Vector2(202, 0)
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Player" parent="." instance=ExtResource("8_j54jp")]
+[node name="Player" parent="." unique_id=37773133 instance=ExtResource("8_j54jp")]
 process_mode = 1
 position = Vector2(62, 201)
 
-[node name="Wind" parent="." instance=ExtResource("11_xf04e")]
+[node name="Wind" parent="." unique_id=2078005095 instance=ExtResource("11_xf04e")]
 process_mode = 1
 
-[node name="Cache" parent="." instance=ExtResource("13_hr6dh")]
+[node name="Cache" parent="." unique_id=1053730415 instance=ExtResource("13_hr6dh")]
 process_mode = 1
 position = Vector2(320, 82)
 
-[node name="DropPoint" type="Area2D" parent="." groups=["drop_point"]]
+[node name="DropPoint" type="Area2D" parent="." unique_id=255344349 groups=["drop_point"]]
 process_mode = 1
 script = ExtResource("14_nrsx4")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DropPoint"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DropPoint" unique_id=350252617]
 shape = SubResource("CircleShape2D_du6bw")
 
-[node name="VisitorManager" parent="." groups=["customer_manager"] instance=ExtResource("14_alqih")]
+[node name="VisitorManager" parent="." unique_id=1972557628 groups=["customer_manager"] instance=ExtResource("14_alqih")]
 
-[node name="ShadowCanvasGroup" type="CanvasGroup" parent="." groups=["shadow_canvas_group"]]
+[node name="ShadowCanvasGroup" type="CanvasGroup" parent="." unique_id=1221451384 groups=["shadow_canvas_group"]]
 process_mode = 1
 self_modulate = Color(0, 0, 0, 0.196078)
 z_index = -1
 
-[node name="InputLogic" parent="." instance=ExtResource("18_dnpum")]
+[node name="InputLogic" parent="." unique_id=1632952309 instance=ExtResource("18_dnpum")]

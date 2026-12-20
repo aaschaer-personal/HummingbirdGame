@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://hpx1s0l0kxve"]
+[gd_scene format=3 uid="uid://hpx1s0l0kxve"]
 
 [ext_resource type="Script" uid="uid://x05spfcrcao6" path="res://src/visitors/visitor.gd" id="1_7cc7u"]
 [ext_resource type="Texture2D" uid="uid://ljcp7bnsusxf" path="res://assets/Visitors/icon_speech_bubble.png" id="2_bq07r"]

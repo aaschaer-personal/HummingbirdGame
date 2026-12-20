@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://8n6btk1o4cqm"]
+[gd_scene format=3 uid="uid://8n6btk1o4cqm"]
 
 [ext_resource type="Script" uid="uid://lfjrlenprg2j" path="res://src/items/seed_packet.gd" id="1_yc81b"]
 [ext_resource type="Texture2D" uid="uid://c6kk8khgnvcqq" path="res://assets/Items/seed_packet.png" id="2_v5bgk"]

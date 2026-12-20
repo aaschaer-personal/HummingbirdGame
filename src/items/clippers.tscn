@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://75v1hugqikb0"]
+[gd_scene format=3 uid="uid://75v1hugqikb0"]
 
 [ext_resource type="Script" uid="uid://bac6krvn6khcn" path="res://src/items/clippers.gd" id="1_k4tqf"]
 [ext_resource type="Texture2D" uid="uid://b7clisib4m80x" path="res://assets/Items/clippers.png" id="2_bpad2"]

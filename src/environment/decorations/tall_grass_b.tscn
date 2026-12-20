@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://b15rwdcnnoy27"]
+
+[ext_resource type="Script" uid="uid://bqglrgvrpep4k" path="res://src/environment/decorations/decoration.gd" id="1_jypim"]
+[ext_resource type="Texture2D" uid="uid://b36j70i2p6iiv" path="res://assets/Environment/Decorations/tall_grass_2.png" id="2_jypim"]
+[ext_resource type="PackedScene" uid="uid://7dvw7728t334" path="res://src/shadows/shadow_generator.tscn" id="3_abj7p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lb0ju"]
+atlas = ExtResource("2_jypim")
+region = Rect2(10, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abj7p"]
+atlas = ExtResource("2_jypim")
+region = Rect2(0, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5l84"]
+atlas = ExtResource("2_jypim")
+region = Rect2(10, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4rf0"]
+atlas = ExtResource("2_jypim")
+region = Rect2(20, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxiy2"]
+atlas = ExtResource("2_jypim")
+region = Rect2(30, 0, 10, 10)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d5l84"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lb0ju")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abj7p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5l84")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w4rf0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nxiy2")
+}],
+"loop": 0,
+"name": &"rustle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m6n4x"]
+size = Vector2(9, 6)
+
+[node name="TallGrassB" type="Area2D" unique_id=534878372]
+z_index = -2
+script = ExtResource("1_jypim")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1085667566]
+sprite_frames = SubResource("SpriteFrames_d5l84")
+autoplay = "default"
+
+[node name="ShadowGenerator" parent="AnimatedSprite2D" unique_id=891231293 instance=ExtResource("3_abj7p")]
+object_height = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=774581637]
+position = Vector2(-0.5, 2)
+shape = SubResource("RectangleShape2D_m6n4x")

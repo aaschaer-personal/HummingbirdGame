@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://dctxne420bfvp"]
+[gd_scene format=3 uid="uid://dctxne420bfvp"]
 
 [ext_resource type="Script" uid="uid://7qrwwmpidv5q" path="res://src/environment/plot.gd" id="1_76vvh"]
 [ext_resource type="Texture2D" uid="uid://baxhh0m5nc24s" path="res://assets/Environment/plot_dirt.png" id="2_tmhfb"]

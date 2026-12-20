@@ -1,4 +1,4 @@
-[gd_scene load_steps=114 format=3 uid="uid://cpttbohtndpah"]
+[gd_scene format=3 uid="uid://cpttbohtndpah"]
 
 [ext_resource type="Script" uid="uid://c87wkjeon2yl0" path="res://src/cache/cache.gd" id="1_30kay"]
 [ext_resource type="PackedScene" uid="uid://cs510j1wjh4d4" path="res://src/cache/cache_ui.tscn" id="2_fvinh"]

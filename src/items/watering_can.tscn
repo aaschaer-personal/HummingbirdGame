@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://54ivqkg17xxg"]
+[gd_scene format=3 uid="uid://54ivqkg17xxg"]
 
 [ext_resource type="Texture2D" uid="uid://bs1lxybc8qv2e" path="res://assets/Items/watering_can.png" id="1_rsdxe"]
 [ext_resource type="Script" uid="uid://c5or0p6fw8gak" path="res://src/items/watering_can.gd" id="1_y64fi"]

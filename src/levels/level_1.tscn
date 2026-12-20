@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://b2mf0dy7rnsjd"]
+[gd_scene format=3 uid="uid://b2mf0dy7rnsjd"]
 
 [ext_resource type="PackedScene" uid="uid://cu1hmijlk3lrc" path="res://src/levels/level.tscn" id="1_ha4oq"]
 [ext_resource type="Script" uid="uid://22sreow8c2xg" path="res://src/levels/level_1.gd" id="2_6svpl"]
@@ -7,50 +7,65 @@
 [ext_resource type="PackedScene" uid="uid://dsj3pfvi7mv2i" path="res://src/environment/stump.tscn" id="8_clbaw"]
 [ext_resource type="PackedScene" uid="uid://cdukg4e0bvkv" path="res://src/visitors/visitor_spawn.tscn" id="9_yoyms"]
 [ext_resource type="PackedScene" uid="uid://cxdexh1a3sbge" path="res://src/environment/sapling.tscn" id="10_bog8p"]
+[ext_resource type="PackedScene" uid="uid://dpaf77ppdxrf8" path="res://src/environment/decorations/flower_a.tscn" id="11_ia7or"]
 [ext_resource type="PackedScene" uid="uid://cd8nwio7iqgcb" path="res://src/environment/pond.tscn" id="12_84l5f"]
+[ext_resource type="PackedScene" uid="uid://csbxu6jgyx6mx" path="res://src/environment/decorations/flower_b.tscn" id="12_riplu"]
+[ext_resource type="PackedScene" uid="uid://17mg3guy53xe" path="res://src/environment/decorations/flower_c.tscn" id="13_q2tyl"]
+[ext_resource type="PackedScene" uid="uid://5p04y08r3uea" path="res://src/environment/decorations/large_fern.tscn" id="14_svtf7"]
+[ext_resource type="PackedScene" uid="uid://br20x5bopx4p1" path="res://src/environment/decorations/medium_fern.tscn" id="15_svtf7"]
+[ext_resource type="PackedScene" uid="uid://hmpkcn1emdje" path="res://src/environment/decorations/small_fern.tscn" id="16_7q1rl"]
 [ext_resource type="AudioStream" uid="uid://coyly02ci1b8u" path="res://assets/Music/Level1.ogg" id="17_0h5df"]
+[ext_resource type="PackedScene" uid="uid://1rtdt33bk5be" path="res://src/environment/decorations/sprout_a.tscn" id="17_svo37"]
+[ext_resource type="PackedScene" uid="uid://kme5l0k6i4b3" path="res://src/environment/decorations/sprout_b.tscn" id="18_5ib0j"]
 [ext_resource type="PackedScene" uid="uid://i58uq73wyw2g" path="res://src/option_aware_audio_player.tscn" id="19_qw5ch"]
+[ext_resource type="PackedScene" uid="uid://n7qjwaofxjyu" path="res://src/environment/decorations/liverwort_a.tscn" id="19_sblag"]
+[ext_resource type="PackedScene" uid="uid://cnnvds8l48246" path="res://src/environment/decorations/liverwort_b.tscn" id="20_bevbp"]
+[ext_resource type="PackedScene" uid="uid://b87knpq1b702v" path="res://src/environment/decorations/small_plants_a.tscn" id="21_sblag"]
+[ext_resource type="PackedScene" uid="uid://dkk4ksmr30t21" path="res://src/environment/decorations/small_plants_b.tscn" id="22_bevbp"]
+[ext_resource type="PackedScene" uid="uid://3gbpky3mg3nn" path="res://src/environment/decorations/tall_grass_a.tscn" id="23_nv4as"]
+[ext_resource type="PackedScene" uid="uid://b15rwdcnnoy27" path="res://src/environment/decorations/tall_grass_b.tscn" id="24_6dq8q"]
+[ext_resource type="PackedScene" uid="uid://da8a4j5yonxfp" path="res://src/environment/decorations/tall_grass_c.tscn" id="25_dccqd"]
 
-[node name="Level1" instance=ExtResource("1_ha4oq")]
+[node name="Level1" unique_id=1389375735 instance=ExtResource("1_ha4oq")]
 script = ExtResource("2_6svpl")
 
-[node name="MusicPlayer" parent="." index="7" instance=ExtResource("19_qw5ch")]
+[node name="MusicPlayer" parent="." index="7" unique_id=840734489 instance=ExtResource("19_qw5ch")]
 process_mode = 3
 stream = ExtResource("17_0h5df")
 autoplay = true
 option = "music_volume"
 
-[node name="Pond" parent="." index="8" instance=ExtResource("12_84l5f")]
+[node name="Pond" parent="." index="8" unique_id=1743916219 instance=ExtResource("12_84l5f")]
 position = Vector2(321, 212)
 
-[node name="Sapling" parent="." index="9" instance=ExtResource("10_bog8p")]
+[node name="Sapling" parent="." index="9" unique_id=1027763558 instance=ExtResource("10_bog8p")]
 position = Vector2(183, 317)
 
-[node name="Plot1" parent="." index="10" instance=ExtResource("7_ewyk6")]
+[node name="Plot1" parent="." index="10" unique_id=1943301313 instance=ExtResource("7_ewyk6")]
 process_mode = 0
 position = Vector2(240, 210)
 
-[node name="Plot2" parent="." index="11" instance=ExtResource("7_ewyk6")]
+[node name="Plot2" parent="." index="11" unique_id=280704990 instance=ExtResource("7_ewyk6")]
 process_mode = 0
 position = Vector2(265, 170)
 
-[node name="Plot3" parent="." index="12" instance=ExtResource("7_ewyk6")]
+[node name="Plot3" parent="." index="12" unique_id=459392275 instance=ExtResource("7_ewyk6")]
 process_mode = 0
 position = Vector2(320, 145)
 
-[node name="Plot4" parent="." index="13" instance=ExtResource("7_ewyk6")]
+[node name="Plot4" parent="." index="13" unique_id=2072161264 instance=ExtResource("7_ewyk6")]
 process_mode = 0
 position = Vector2(320, 274)
 
-[node name="Plot5" parent="." index="14" instance=ExtResource("7_ewyk6")]
+[node name="Plot5" parent="." index="14" unique_id=1344822314 instance=ExtResource("7_ewyk6")]
 process_mode = 0
 position = Vector2(375, 250)
 
-[node name="Plot6" parent="." index="15" instance=ExtResource("7_ewyk6")]
+[node name="Plot6" parent="." index="15" unique_id=1804352294 instance=ExtResource("7_ewyk6")]
 process_mode = 0
 position = Vector2(400, 210)
 
-[node name="Grass" type="Sprite2D" parent="." index="16"]
+[node name="Grass" type="Sprite2D" parent="." index="16" unique_id=1769318790]
 z_index = -3
 texture_repeat = 2
 position = Vector2(320, 180)
@@ -58,9 +73,406 @@ texture = ExtResource("7_jwsek")
 region_enabled = true
 region_rect = Rect2(0, 0, 640, 360)
 
-[node name="Stump" parent="." index="17" instance=ExtResource("8_clbaw")]
+[node name="Stump" parent="." index="17" unique_id=177297451 instance=ExtResource("8_clbaw")]
 z_index = -1
 position = Vector2(72, 267)
 
-[node name="VisitorSpawn" parent="Stump" index="1" instance=ExtResource("9_yoyms")]
+[node name="VisitorSpawn" parent="Stump" index="1" unique_id=775994614 instance=ExtResource("9_yoyms")]
 position = Vector2(1, -21)
+
+[node name="Decorations" type="Node2D" parent="." index="19" unique_id=1919520511]
+
+[node name="FlowerA" parent="Decorations" index="0" unique_id=534878372 instance=ExtResource("11_ia7or")]
+position = Vector2(563, 295)
+
+[node name="FlowerA2" parent="Decorations" index="1" unique_id=1769424039 instance=ExtResource("11_ia7or")]
+position = Vector2(578, 324)
+flip = true
+
+[node name="FlowerA3" parent="Decorations" index="2" unique_id=1767166992 instance=ExtResource("11_ia7or")]
+position = Vector2(81, 84)
+flip = true
+
+[node name="FlowerA4" parent="Decorations" index="3" unique_id=861098895 instance=ExtResource("11_ia7or")]
+position = Vector2(192, 45)
+
+[node name="FlowerA5" parent="Decorations" index="4" unique_id=765589893 instance=ExtResource("11_ia7or")]
+position = Vector2(439, 33)
+
+[node name="FlowerA6" parent="Decorations" index="5" unique_id=277684825 instance=ExtResource("11_ia7or")]
+position = Vector2(602, 132)
+flip = true
+
+[node name="FlowerA7" parent="Decorations" index="6" unique_id=824596969 instance=ExtResource("11_ia7or")]
+position = Vector2(35, 215)
+
+[node name="FlowerA8" parent="Decorations" index="7" unique_id=1936855106 instance=ExtResource("11_ia7or")]
+position = Vector2(265, 338)
+flip = true
+
+[node name="FlowerB" parent="Decorations" index="8" unique_id=1018072137 instance=ExtResource("12_riplu")]
+position = Vector2(541, 328)
+
+[node name="FlowerB2" parent="Decorations" index="9" unique_id=1079254110 instance=ExtResource("12_riplu")]
+position = Vector2(578, 306)
+flip = true
+
+[node name="FlowerB3" parent="Decorations" index="10" unique_id=416269970 instance=ExtResource("12_riplu")]
+position = Vector2(14, 161)
+flip = true
+
+[node name="FlowerB4" parent="Decorations" index="11" unique_id=332976523 instance=ExtResource("12_riplu")]
+position = Vector2(606, 166)
+
+[node name="FlowerB5" parent="Decorations" index="12" unique_id=725590739 instance=ExtResource("12_riplu")]
+position = Vector2(290, 328)
+flip = true
+
+[node name="FlowerB6" parent="Decorations" index="13" unique_id=1567539275 instance=ExtResource("12_riplu")]
+position = Vector2(462, 21)
+
+[node name="FlowerB7" parent="Decorations" index="14" unique_id=1025831651 instance=ExtResource("12_riplu")]
+position = Vector2(388, 153)
+
+[node name="FlowerB8" parent="Decorations" index="15" unique_id=327191814 instance=ExtResource("12_riplu")]
+position = Vector2(163, 129)
+
+[node name="FlowerB9" parent="Decorations" index="16" unique_id=309909478 instance=ExtResource("12_riplu")]
+position = Vector2(17, 52)
+
+[node name="FlowerC" parent="Decorations" index="17" unique_id=1341492235 instance=ExtResource("13_q2tyl")]
+position = Vector2(557, 315)
+
+[node name="FlowerC2" parent="Decorations" index="18" unique_id=1461950343 instance=ExtResource("13_q2tyl")]
+position = Vector2(186, 195)
+
+[node name="FlowerC3" parent="Decorations" index="19" unique_id=765572127 instance=ExtResource("13_q2tyl")]
+position = Vector2(103, 335)
+flip = true
+
+[node name="FlowerC4" parent="Decorations" index="20" unique_id=1764672225 instance=ExtResource("13_q2tyl")]
+position = Vector2(31, 329)
+
+[node name="FlowerC5" parent="Decorations" index="21" unique_id=2081435442 instance=ExtResource("13_q2tyl")]
+position = Vector2(24, 90)
+flip = true
+
+[node name="FlowerC6" parent="Decorations" index="22" unique_id=1053550009 instance=ExtResource("13_q2tyl")]
+position = Vector2(214, 26)
+flip = true
+
+[node name="FlowerC7" parent="Decorations" index="23" unique_id=966479878 instance=ExtResource("13_q2tyl")]
+position = Vector2(406, 13)
+
+[node name="FlowerC8" parent="Decorations" index="24" unique_id=40944860 instance=ExtResource("13_q2tyl")]
+position = Vector2(629, 117)
+flip = true
+
+[node name="FlowerC9" parent="Decorations" index="25" unique_id=1092776240 instance=ExtResource("13_q2tyl")]
+position = Vector2(619, 298)
+
+[node name="FlowerC10" parent="Decorations" index="26" unique_id=1949650774 instance=ExtResource("13_q2tyl")]
+position = Vector2(414, 144)
+
+[node name="LargeFern" parent="Decorations" index="27" unique_id=1760252277 instance=ExtResource("14_svtf7")]
+position = Vector2(92, 268)
+
+[node name="LargeFern2" parent="Decorations" index="28" unique_id=698218059 instance=ExtResource("14_svtf7")]
+position = Vector2(47, 264)
+
+[node name="LargeFern3" parent="Decorations" index="29" unique_id=246186332 instance=ExtResource("14_svtf7")]
+position = Vector2(55, 270)
+
+[node name="MediumFern" parent="Decorations" index="30" unique_id=898353342 instance=ExtResource("15_svtf7")]
+position = Vector2(94, 257)
+
+[node name="MediumFern2" parent="Decorations" index="31" unique_id=263077846 instance=ExtResource("15_svtf7")]
+position = Vector2(53, 253)
+
+[node name="MediumFern3" parent="Decorations" index="32" unique_id=1407370108 instance=ExtResource("15_svtf7")]
+position = Vector2(173, 317)
+
+[node name="MediumFern4" parent="Decorations" index="33" unique_id=2039207101 instance=ExtResource("15_svtf7")]
+position = Vector2(288, 202)
+
+[node name="SmallFern" parent="Decorations" index="34" unique_id=71796939 instance=ExtResource("16_7q1rl")]
+position = Vector2(102, 263)
+
+[node name="SmallFern3" parent="Decorations" index="35" unique_id=1309847821 instance=ExtResource("16_7q1rl")]
+position = Vector2(191, 310)
+
+[node name="SproutA" parent="Decorations" index="36" unique_id=1574330509 instance=ExtResource("17_svo37")]
+position = Vector2(149, 307)
+
+[node name="SproutB" parent="Decorations" index="37" unique_id=2071223710 instance=ExtResource("18_5ib0j")]
+position = Vector2(161, 299)
+
+[node name="LiverwortA" parent="Decorations" index="38" unique_id=733388104 instance=ExtResource("19_sblag")]
+position = Vector2(348, 223)
+
+[node name="LiverwortA2" parent="Decorations" index="39" unique_id=1495944330 instance=ExtResource("19_sblag")]
+position = Vector2(299, 198)
+flip = true
+
+[node name="LiverwortB" parent="Decorations" index="40" unique_id=1678032556 instance=ExtResource("20_bevbp")]
+position = Vector2(290, 223)
+
+[node name="SmallPlantsA" parent="Decorations" index="41" unique_id=1644427751 instance=ExtResource("21_sblag")]
+position = Vector2(45, 53)
+
+[node name="SmallPlantsA2" parent="Decorations" index="42" unique_id=527711356 instance=ExtResource("21_sblag")]
+position = Vector2(52, 70)
+flip = true
+
+[node name="SmallPlantsA3" parent="Decorations" index="43" unique_id=512245983 instance=ExtResource("21_sblag")]
+position = Vector2(147, 293)
+flip = true
+
+[node name="SmallPlantsA4" parent="Decorations" index="44" unique_id=1219539428 instance=ExtResource("21_sblag")]
+position = Vector2(201, 174)
+
+[node name="SmallPlantsA5" parent="Decorations" index="45" unique_id=260628713 instance=ExtResource("21_sblag")]
+position = Vector2(318, 328)
+flip = true
+
+[node name="SmallPlantsA6" parent="Decorations" index="46" unique_id=1254508702 instance=ExtResource("21_sblag")]
+position = Vector2(617, 141)
+
+[node name="SmallPlantsA7" parent="Decorations" index="47" unique_id=1854771305 instance=ExtResource("21_sblag")]
+position = Vector2(305, 22)
+flip = true
+
+[node name="SmallPlantsA8" parent="Decorations" index="48" unique_id=73403108 instance=ExtResource("21_sblag")]
+position = Vector2(607, 302)
+flip = true
+
+[node name="SmallPlantsB" parent="Decorations" index="49" unique_id=35735372 instance=ExtResource("22_bevbp")]
+position = Vector2(76, 67)
+
+[node name="SmallPlantsB2" parent="Decorations" index="50" unique_id=2087159126 instance=ExtResource("22_bevbp")]
+position = Vector2(166, 191)
+flip = true
+
+[node name="SmallPlantsB3" parent="Decorations" index="51" unique_id=1076023550 instance=ExtResource("22_bevbp")]
+position = Vector2(348, 344)
+
+[node name="SmallPlantsB4" parent="Decorations" index="52" unique_id=1326926533 instance=ExtResource("22_bevbp")]
+position = Vector2(511, 315)
+
+[node name="SmallPlantsB5" parent="Decorations" index="53" unique_id=883295058 instance=ExtResource("22_bevbp")]
+position = Vector2(56, 331)
+flip = true
+
+[node name="SmallPlantsB6" parent="Decorations" index="54" unique_id=466596988 instance=ExtResource("22_bevbp")]
+position = Vector2(606, 109)
+
+[node name="SmallPlantsB7" parent="Decorations" index="55" unique_id=672318517 instance=ExtResource("22_bevbp")]
+position = Vector2(460, 38)
+flip = true
+
+[node name="SmallPlantsB8" parent="Decorations" index="56" unique_id=1934669293 instance=ExtResource("22_bevbp")]
+position = Vector2(432, 290)
+flip = true
+
+[node name="TallGrassA" parent="Decorations" index="57" unique_id=1003395232 instance=ExtResource("23_nv4as")]
+position = Vector2(538, 304)
+
+[node name="TallGrassA2" parent="Decorations" index="58" unique_id=834821200 instance=ExtResource("23_nv4as")]
+position = Vector2(594, 333)
+flip = true
+
+[node name="TallGrassA3" parent="Decorations" index="59" unique_id=1190913471 instance=ExtResource("23_nv4as")]
+position = Vector2(66, 83)
+flip = true
+
+[node name="TallGrassA4" parent="Decorations" index="60" unique_id=10385924 instance=ExtResource("23_nv4as")]
+position = Vector2(195, 19)
+
+[node name="TallGrassA5" parent="Decorations" index="61" unique_id=899269794 instance=ExtResource("23_nv4as")]
+position = Vector2(291, 10)
+flip = true
+
+[node name="TallGrassA6" parent="Decorations" index="62" unique_id=82659985 instance=ExtResource("23_nv4as")]
+position = Vector2(424, 21)
+
+[node name="TallGrassA7" parent="Decorations" index="63" unique_id=1892804457 instance=ExtResource("23_nv4as")]
+position = Vector2(490, 27)
+
+[node name="TallGrassA8" parent="Decorations" index="64" unique_id=889375110 instance=ExtResource("23_nv4as")]
+position = Vector2(617, 126)
+flip = true
+
+[node name="TallGrassA9" parent="Decorations" index="65" unique_id=820850441 instance=ExtResource("23_nv4as")]
+position = Vector2(616, 153)
+
+[node name="TallGrassA11" parent="Decorations" index="66" unique_id=1103120405 instance=ExtResource("23_nv4as")]
+position = Vector2(40, 88)
+
+[node name="TallGrassA12" parent="Decorations" index="67" unique_id=1416724334 instance=ExtResource("23_nv4as")]
+position = Vector2(25, 170)
+
+[node name="TallGrassA13" parent="Decorations" index="68" unique_id=1783054665 instance=ExtResource("23_nv4as")]
+position = Vector2(20, 336)
+
+[node name="TallGrassA14" parent="Decorations" index="69" unique_id=472952081 instance=ExtResource("23_nv4as")]
+position = Vector2(70, 338)
+
+[node name="TallGrassA15" parent="Decorations" index="70" unique_id=1532820528 instance=ExtResource("23_nv4as")]
+position = Vector2(99, 347)
+
+[node name="TallGrassA16" parent="Decorations" index="71" unique_id=114404337 instance=ExtResource("23_nv4as")]
+position = Vector2(283, 345)
+
+[node name="TallGrassA17" parent="Decorations" index="72" unique_id=498021841 instance=ExtResource("23_nv4as")]
+position = Vector2(283, 345)
+
+[node name="TallGrassA18" parent="Decorations" index="73" unique_id=812437709 instance=ExtResource("23_nv4as")]
+position = Vector2(471, 339)
+
+[node name="TallGrassA19" parent="Decorations" index="74" unique_id=1387599744 instance=ExtResource("23_nv4as")]
+position = Vector2(486, 342)
+
+[node name="TallGrassA10" parent="Decorations" index="75" unique_id=244990545 instance=ExtResource("23_nv4as")]
+position = Vector2(614, 281)
+
+[node name="TallGrassA20" parent="Decorations" index="76" unique_id=826193293 instance=ExtResource("23_nv4as")]
+position = Vector2(18, 182)
+
+[node name="TallGrassA21" parent="Decorations" index="77" unique_id=1843156168 instance=ExtResource("23_nv4as")]
+position = Vector2(45, 227)
+flip = true
+
+[node name="TallGrassA22" parent="Decorations" index="78" unique_id=1544735653 instance=ExtResource("23_nv4as")]
+position = Vector2(381, 138)
+flip = true
+
+[node name="TallGrassA23" parent="Decorations" index="79" unique_id=1608323289 instance=ExtResource("23_nv4as")]
+position = Vector2(385, 167)
+
+[node name="TallGrassA24" parent="Decorations" index="80" unique_id=13003870 instance=ExtResource("23_nv4as")]
+position = Vector2(401, 139)
+
+[node name="TallGrassA25" parent="Decorations" index="81" unique_id=1718068716 instance=ExtResource("23_nv4as")]
+position = Vector2(180, 181)
+
+[node name="TallGrassB" parent="Decorations" index="82" unique_id=301178235 instance=ExtResource("24_6dq8q")]
+position = Vector2(516, 333)
+
+[node name="TallGrassB2" parent="Decorations" index="83" unique_id=1158542749 instance=ExtResource("24_6dq8q")]
+position = Vector2(599, 282)
+flip = true
+
+[node name="TallGrassB3" parent="Decorations" index="84" unique_id=303233354 instance=ExtResource("24_6dq8q")]
+position = Vector2(18, 71)
+flip = true
+
+[node name="TallGrassB4" parent="Decorations" index="85" unique_id=643998749 instance=ExtResource("24_6dq8q")]
+position = Vector2(164, 37)
+
+[node name="TallGrassB5" parent="Decorations" index="86" unique_id=1289784346 instance=ExtResource("24_6dq8q")]
+position = Vector2(281, 19)
+flip = true
+
+[node name="TallGrassB6" parent="Decorations" index="87" unique_id=954158781 instance=ExtResource("24_6dq8q")]
+position = Vector2(448, 8)
+
+[node name="TallGrassB7" parent="Decorations" index="88" unique_id=891511488 instance=ExtResource("24_6dq8q")]
+position = Vector2(625, 269)
+flip = true
+
+[node name="TallGrassB8" parent="Decorations" index="89" unique_id=392208188 instance=ExtResource("24_6dq8q")]
+position = Vector2(34, 75)
+flip = true
+
+[node name="TallGrassB9" parent="Decorations" index="90" unique_id=1553386813 instance=ExtResource("24_6dq8q")]
+position = Vector2(92, 71)
+
+[node name="TallGrassB10" parent="Decorations" index="91" unique_id=676932378 instance=ExtResource("24_6dq8q")]
+position = Vector2(21, 307)
+
+[node name="TallGrassB11" parent="Decorations" index="92" unique_id=1125733578 instance=ExtResource("24_6dq8q")]
+position = Vector2(83, 330)
+flip = true
+
+[node name="TallGrassB12" parent="Decorations" index="93" unique_id=988821736 instance=ExtResource("24_6dq8q")]
+position = Vector2(244, 348)
+
+[node name="TallGrassB13" parent="Decorations" index="94" unique_id=1801799001 instance=ExtResource("24_6dq8q")]
+position = Vector2(305, 340)
+flip = true
+
+[node name="TallGrassB14" parent="Decorations" index="95" unique_id=1137896413 instance=ExtResource("24_6dq8q")]
+position = Vector2(484, 327)
+
+[node name="TallGrassB15" parent="Decorations" index="96" unique_id=1241543980 instance=ExtResource("24_6dq8q")]
+position = Vector2(24, 205)
+flip = true
+
+[node name="TallGrassB16" parent="Decorations" index="97" unique_id=503765030 instance=ExtResource("24_6dq8q")]
+position = Vector2(408, 154)
+flip = true
+
+[node name="TallGrassB17" parent="Decorations" index="98" unique_id=1922830241 instance=ExtResource("24_6dq8q")]
+position = Vector2(202, 185)
+flip = true
+
+[node name="TallGrassB18" parent="Decorations" index="99" unique_id=1387275960 instance=ExtResource("24_6dq8q")]
+position = Vector2(524, 206)
+flip = true
+
+[node name="TallGrassB20" parent="Decorations" index="100" unique_id=1940564817 instance=ExtResource("24_6dq8q")]
+position = Vector2(158, 116)
+
+[node name="TallGrassC" parent="Decorations" index="101" unique_id=1546951140 instance=ExtResource("25_dccqd")]
+position = Vector2(534, 287)
+
+[node name="TallGrassC2" parent="Decorations" index="102" unique_id=979658603 instance=ExtResource("25_dccqd")]
+position = Vector2(63, 53)
+flip = true
+
+[node name="TallGrassC3" parent="Decorations" index="103" unique_id=1120121089 instance=ExtResource("25_dccqd")]
+position = Vector2(315, 14)
+flip = true
+
+[node name="TallGrassC4" parent="Decorations" index="104" unique_id=875948768 instance=ExtResource("25_dccqd")]
+position = Vector2(619, 93)
+flip = true
+
+[node name="TallGrassC5" parent="Decorations" index="105" unique_id=507091608 instance=ExtResource("25_dccqd")]
+position = Vector2(605, 144)
+flip = true
+
+[node name="TallGrassC6" parent="Decorations" index="106" unique_id=1131143867 instance=ExtResource("25_dccqd")]
+position = Vector2(373, 156)
+flip = true
+
+[node name="TallGrassC7" parent="Decorations" index="107" unique_id=1808682925 instance=ExtResource("25_dccqd")]
+position = Vector2(321, 337)
+flip = true
+
+[node name="TallGrassC8" parent="Decorations" index="108" unique_id=1385053860 instance=ExtResource("25_dccqd")]
+position = Vector2(17, 320)
+flip = true
+
+[node name="TallGrassC9" parent="Decorations" index="109" unique_id=1405912127 instance=ExtResource("25_dccqd")]
+position = Vector2(33, 191)
+flip = true
+
+[node name="TallGrassC10" parent="Decorations" index="110" unique_id=1191402895 instance=ExtResource("25_dccqd")]
+position = Vector2(106, 79)
+flip = true
+
+[node name="TallGrassC11" parent="Decorations" index="111" unique_id=216257173 instance=ExtResource("25_dccqd")]
+position = Vector2(182, 28)
+flip = true
+
+[node name="TallGrassC12" parent="Decorations" index="112" unique_id=664780553 instance=ExtResource("25_dccqd")]
+position = Vector2(513, 212)
+flip = true
+
+[node name="TallGrassC14" parent="Decorations" index="113" unique_id=797539506 instance=ExtResource("25_dccqd")]
+position = Vector2(172, 118)
+
+[node name="TallGrassC15" parent="Decorations" index="114" unique_id=1946746018 instance=ExtResource("25_dccqd")]
+position = Vector2(445, 282)
+flip = true

@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://cxdexh1a3sbge"]
+[gd_scene format=3 uid="uid://cxdexh1a3sbge"]
 
 [ext_resource type="PackedScene" uid="uid://chvf2ks32aa4d" path="res://src/environment/base_sapling.tscn" id="1_fottv"]
 [ext_resource type="Texture2D" uid="uid://cw71i7uec1rbb" path="res://assets/Environment/sapling_bottom_rustle.png" id="2_5i7pj"]

@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cnnvds8l48246"]
+
+[ext_resource type="Script" uid="uid://xuja6gwyulry" path="res://src/environment/decorations/decoration_with_shadow.gd" id="1_v4cyh"]
+[ext_resource type="Texture2D" uid="uid://dm8j5a0w1pk78" path="res://assets/Environment/Decorations/liverwort_2.png" id="2_v4cyh"]
+[ext_resource type="Texture2D" uid="uid://q0nq257iyw6i" path="res://assets/Environment/Decorations/liverwort_2_shadow.png" id="3_74t3r"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t5xal"]
+atlas = ExtResource("2_v4cyh")
+region = Rect2(0, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4f3yn"]
+atlas = ExtResource("2_v4cyh")
+region = Rect2(0, 0, 8, 8)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4f3yn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t5xal")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4f3yn")
+}],
+"loop": 0,
+"name": &"rustle",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kqd0s"]
+atlas = ExtResource("3_74t3r")
+region = Rect2(0, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05ek8"]
+atlas = ExtResource("3_74t3r")
+region = Rect2(0, 0, 8, 8)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kqd0s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kqd0s")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05ek8")
+}],
+"loop": 0,
+"name": &"rustle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jg1yr"]
+size = Vector2(6, 7)
+
+[node name="LiverwortB" type="Area2D" unique_id=534878372]
+z_index = -2
+script = ExtResource("1_v4cyh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1085667566]
+sprite_frames = SubResource("SpriteFrames_4f3yn")
+autoplay = "default"
+
+[node name="Shadow" type="AnimatedSprite2D" parent="." unique_id=913129451]
+sprite_frames = SubResource("SpriteFrames_kqd0s")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=774581637]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_jg1yr")

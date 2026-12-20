@@ -1,4 +1,4 @@
-[gd_scene load_steps=81 format=3 uid="uid://qsrtb72hub0g"]
+[gd_scene format=3 uid="uid://qsrtb72hub0g"]
 
 [ext_resource type="PackedScene" uid="uid://5rcf7awoltde" path="res://src/flowers/flower.tscn" id="1_43p25"]
 [ext_resource type="Texture2D" uid="uid://du41deyxtp6ui" path="res://assets/Flowers/Sunflower/sunflower_bloom_petals_1.png" id="2_qq8ba"]

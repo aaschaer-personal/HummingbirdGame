@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://p20nhe72cui7"]
+[gd_scene format=3 uid="uid://p20nhe72cui7"]
 
 [ext_resource type="Texture2D" uid="uid://dboc2q5ry8sqm" path="res://assets/UI/cache_ui_frame.png" id="1_okmmr"]
 [ext_resource type="Script" uid="uid://0xxhpordeta1" path="res://src/UI/main_menu.gd" id="2_vo58w"]
@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cs238mtvd8a3i" path="res://src/UI/options.tscn" id="4_ijhxi"]
 [ext_resource type="PackedScene" uid="uid://csw74gsfwu543" path="res://src/UI/credits.tscn" id="5_a16ur"]
 
-[node name="MainMenu" type="NinePatchRect"]
+[node name="MainMenu" type="NinePatchRect" unique_id=1621631369]
 offset_right = 640.0
 offset_bottom = 360.0
 texture = ExtResource("1_okmmr")
@@ -17,15 +17,15 @@ patch_margin_right = 6
 patch_margin_bottom = 6
 script = ExtResource("2_vo58w")
 
-[node name="Version" type="Label" parent="."]
+[node name="Version" type="Label" parent="." unique_id=1837273586]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 342.0
 offset_right = 31.0
 offset_bottom = 354.0
-text = "v0.11.1"
+text = "v0.12"
 
-[node name="VBoxContainer" type="HFlowContainer" parent="."]
+[node name="VBoxContainer" type="HFlowContainer" parent="." unique_id=674771594]
 layout_mode = 0
 offset_left = 190.0
 offset_top = 50.0
@@ -33,21 +33,21 @@ offset_right = 450.0
 offset_bottom = 210.0
 alignment = 1
 
-[node name="Title" type="Label" parent="VBoxContainer"]
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=665190546]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Main Menu"
 horizontal_alignment = 1
 
-[node name="Space" type="Label" parent="VBoxContainer"]
+[node name="Space" type="Label" parent="VBoxContainer" unique_id=2138538971]
 layout_mode = 2
 text = "                                                        "
 
-[node name="PlayButton" type="TextureButton" parent="VBoxContainer"]
+[node name="PlayButton" type="TextureButton" parent="VBoxContainer" unique_id=1974300843]
 layout_mode = 2
 texture_normal = ExtResource("3_vkfmv")
 
-[node name="Label" type="Label" parent="VBoxContainer/PlayButton"]
+[node name="Label" type="Label" parent="VBoxContainer/PlayButton" unique_id=555698489]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 3.0
@@ -58,11 +58,11 @@ text = "Play"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="OptionsButton" type="TextureButton" parent="VBoxContainer"]
+[node name="OptionsButton" type="TextureButton" parent="VBoxContainer" unique_id=576410291]
 layout_mode = 2
 texture_normal = ExtResource("3_vkfmv")
 
-[node name="Label" type="Label" parent="VBoxContainer/OptionsButton"]
+[node name="Label" type="Label" parent="VBoxContainer/OptionsButton" unique_id=304285446]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 3.0
@@ -73,11 +73,11 @@ text = "Options"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="CreditsButton" type="TextureButton" parent="VBoxContainer"]
+[node name="CreditsButton" type="TextureButton" parent="VBoxContainer" unique_id=580572842]
 layout_mode = 2
 texture_normal = ExtResource("3_vkfmv")
 
-[node name="Label" type="Label" parent="VBoxContainer/CreditsButton"]
+[node name="Label" type="Label" parent="VBoxContainer/CreditsButton" unique_id=15338342]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 5.0
@@ -88,11 +88,11 @@ text = "Credits"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="QuitButton" type="TextureButton" parent="VBoxContainer"]
+[node name="QuitButton" type="TextureButton" parent="VBoxContainer" unique_id=1979155839]
 layout_mode = 2
 texture_normal = ExtResource("3_vkfmv")
 
-[node name="Label" type="Label" parent="VBoxContainer/QuitButton"]
+[node name="Label" type="Label" parent="VBoxContainer/QuitButton" unique_id=1032316287]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 5.0
@@ -103,7 +103,7 @@ text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Options" parent="." instance=ExtResource("4_ijhxi")]
+[node name="Options" parent="." unique_id=1510701044 instance=ExtResource("4_ijhxi")]
 visible = false
 layout_mode = 0
 offset_left = 196.0
@@ -111,7 +111,7 @@ offset_top = 16.0
 offset_right = 444.0
 offset_bottom = 344.0
 
-[node name="Credits" parent="." instance=ExtResource("5_a16ur")]
+[node name="Credits" parent="." unique_id=405814237 instance=ExtResource("5_a16ur")]
 visible = false
 layout_mode = 0
 offset_left = 170.0

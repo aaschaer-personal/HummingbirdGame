@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bthpcl3gbouwc"]
+[gd_scene format=3 uid="uid://bthpcl3gbouwc"]
 
 [ext_resource type="Script" uid="uid://uh7heog5jqkf" path="res://src/flowers/cut_flower.gd" id="1_3umnu"]
 [ext_resource type="AudioStream" uid="uid://dircmtyt3bfx8" path="res://assets/Sounds/levitate.wav" id="2_bivbc"]
